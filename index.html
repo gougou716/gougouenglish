@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOUGOU ENGLISH - 智能英文單字助理</title>
+    <meta name="description" content="智能英文單字學習工具，快速查詢詞性與定義">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="app-container">
+        <header>
+            <h1 id="main-title"><a href="index.html">GOUGOU ENGLISH</a></h1>
+            <p class="subtitle">輸入單字，自動分析詞性與含義</p>
+        </header>
+
+        <section class="search-section">
+            <div class="input-wrapper">
+                <input type="text" id="word-input" placeholder="例如: amazing" aria-label="輸入英文單字">
+                <button id="search-btn">
+                    <span class="btn-text">查詢</span>
+                    <div class="loader" id="loader"></div>
+                </button>
+            </div>
+        </section>
+
+        <section id="result-container" class="result-container hidden">
+            <!-- 結果會動態插入在這裡 -->
+        </section>
+
+        <section id="error-message" class="error-message hidden">
+            <p>抱歉，找不到該單字的資料，請確認拼字是否正確。</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
